@@ -1,28 +1,17 @@
 pipeline {
-
     agent any
 
     stages {
-
-        stage('Compile') {
-
+        stage('Build') {
             steps {
-
                 bat 'javac pg.java'
-
             }
-
         }
 
         stage('Run') {
-
             steps {
-
                 bat 'java pg'
-
             }
-
         }
-
     }
 }
